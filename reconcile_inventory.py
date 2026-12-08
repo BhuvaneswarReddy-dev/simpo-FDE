@@ -39,6 +39,10 @@ def parse_quantity(raw):
 
 
 def reconcile(rows, db):
+    # A re-import rebuilds stock from the CSV, which would put sold units back
+    if db.execute("SELECT 1 FROM sqlite_master WHERE name='orders'").fetchone() and \
+            db.execute("SELECT 1 FROM orders WHERE status='CONFIRMED'").fetchone():
+        raise RuntimeError("Import stopped: confirmed orders exist, re-importing would restore sold stock")
     db.executescript(SCHEMA)
     log = {}
     groups = defaultdict(list)

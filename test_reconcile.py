@@ -27,6 +27,16 @@ class ReconcileTests(unittest.TestCase):
         self.assertEqual(db.execute("SELECT quantity FROM products").fetchone()[0], 4)
         self.assertEqual(db.execute("SELECT merged_into_sku FROM import_log WHERE outcome='merged'").fetchone()[0], "A")
 
+    def test_reimport_cannot_restore_sold_stock(self):
+        db = sqlite3.connect(":memory:")
+        reconcile([row("A", "5")], db)
+        db.execute("CREATE TABLE orders (status TEXT)")
+        db.execute("INSERT INTO orders VALUES ('CONFIRMED')")
+        db.execute("UPDATE products SET quantity=3")
+        with self.assertRaises(RuntimeError):
+            reconcile([row("A", "5")], db)
+        self.assertEqual(db.execute("SELECT quantity FROM products").fetchone()[0], 3)
+
 
 if __name__ == "__main__":
     unittest.main()
