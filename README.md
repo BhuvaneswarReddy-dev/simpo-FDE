@@ -53,3 +53,5 @@ SQL tables: `products`, `import_log` (one row per CSV row, with reason and merge
 Re-running the import after sales put sold units back into stock while the orders stayed CONFIRMED.
 
 **Hardest bug.** The one above, found in AI review, not by the first tests. Failing case: stock 5, sell 2, re-import, stock shows 5. Fix: the import now stops if confirmed orders exist. Verified by `test_reimport_cannot_restore_sold_stock`.
+
+**My decisions.** I chose Option 1 and Python with SQLite. I ran each step on Windows and checked the output.
