@@ -1,0 +1,501 @@
+sku,name,quantity,source,updated_at
+HW-00315,Hinge M8,83,excel,2026-11-28
+HW-00236,Drill Bit M4,59,excel,2026-11-28
+HW-00378,Drill Bit M10,156,excel,2026-11-25
+HW-00286,Drill Bit M6,98,desktop,2026-11-16
+HW-00193,Anchor M10,119,desktop,2026-11-05
+HW-00095,Hex Bolt M12,198,excel,2026-11-16
+HW-00266,Drill Bit M6,106,excel,2026-11-20
+HW-00295,Anchor M10,76,excel,2026-11-06
+HW-00113,Drill Bit M10,111,desktop,2026-11-14
+HW-00258,Washer M8,170,excel,2026-11-21
+HW-00055,Washer M8,191 pcs,excel,2026-11-20
+HW-00206,Drill Bit M4,61 pcs,desktop,2026-11-09
+HW-00317,Washer M12,129,desktop,2026-11-06
+HW-00058,Washer M8,198,desktop,2026-11-24
+HW-00124,Drill Bit M10,twelve,excel,2026-11-10
+BAD-003,Nail Pack M8,10-12,desktop,2026-11-10
+HW-00175,Hinge M10,ten,desktop,2026-11-16
+HW-00184,Wood Screw M8,34,excel,2026-11-24
+HW-00181,Anchor M6,128,excel,2026-11-08
+HW-00207,Clamp M12,190,desktop,2026-11-24
+HW-00350,Drill Bit M12,twenty,excel,2026-11-22
+,Anchor M6,62,excel,2026-11-26
+HW-00274,Drill Bit M6,129,desktop,2026-11-17
+HW-00217,Wood Screw M4,122,desktop,2026-11-03
+HW-00373,Anchor M8,115,excel,2026-11-19
+HW-00387,Hex Bolt M4,139,excel,2026-11-02
+ hw-00088 ,Clamp M12,157 pcs,desktop,2026-11-24
+HW-00122,Hinge M10,76,desktop,2026-11-10
+HW-00042,Anchor M10,100,excel,2026-11-14
+HW-00242,Washer M4,86,desktop,2026-11-17
+HW-00096,Anchor M10,91,excel,2026-11-18
+HW-00291,Clamp M10,95,excel,2026-11-29
+HW-00109,Clamp M10,80,desktop,2026-11-03
+HW-00374,Anchor M8,3,desktop,2026-11-02
+ hw-00210 ,Hex Bolt M10,8,desktop,2026-11-26
+HW-00270,Washer M8,155 pcs,desktop,2026-11-21
+HW-00157,Hinge M10,121 pcs,desktop,2026-11-13
+HW-00036,Wood Screw M4,166,excel,2026-11-24
+HW-00328,Hinge M6,108 pcs,excel,2026-11-30
+HW-00210,Hex Bolt M10,8,excel,2026-11-14
+HW-00086,Nail Pack M4,179 pcs,desktop,2026-11-30
+HW-00208,Drill Bit M12,158,excel,2026-11-22
+HW-00225,Clamp M4,37,desktop,2026-11-24
+HW-00273,Nail Pack M8,57,desktop,2026-11-14
+NEG-016,Wood Screw M4,-4,excel,2026-11-15
+HW-00011,Nail Pack M10,42,excel,2026-11-30
+BAD-004,Wood Screw M4,,excel,2026-11-21
+HW-00089,Nail Pack M8,122,desktop,2026-11-27
+,Hinge M10,178,excel,2026-11-06
+HW-00132,Wood Screw M12,126,desktop,2026-11-05
+HW-00081,Drill Bit M4,163,desktop,2026-11-22
+HW-00093,Hinge M4,181,excel,2026-11-14
+HW-00077,Clamp M6,108,excel,2026-11-13
+HW-00150,Drill Bit M4,65,excel,2026-11-28
+HW-00180,Hex Bolt M12,71,desktop,2026-11-30
+HW-00170,Anchor M6,162,desktop,2026-11-14
+HW-00075,Drill Bit M4,twelve,excel,2026-11-17
+HW-00244,Hinge M6,66,desktop,2026-11-25
+HW-00213,Nail Pack M12,twelve,excel,2026-11-04
+HW-00165,Drill Bit M4,ten,excel,2026-11-04
+HW-00050,Drill Bit M4,118,desktop,2026-11-15
+HW-00237,Hex Bolt M10,112,desktop,2026-11-28
+HW-00010,Wood Screw M12,69,desktop,2026-11-18
+HW-00342,Drill Bit M4,95 pcs,excel,2026-11-19
+HW-00369,Hex Bolt M8,48,excel,2026-11-19
+HW-00117,Drill Bit M4,98,excel,2026-11-28
+HW-00123,Nail Pack M12,95,excel,2026-11-14
+HW-00103,Anchor M4,twenty,excel,2026-11-01
+HW-00121,Nail Pack M10,177 pcs,excel,2026-11-26
+HW-00039,Nail Pack M12,20 pcs,desktop,2026-11-02
+HW-00365,Anchor M4,192,desktop,2026-11-10
+HW-00256,Drill Bit M4,162,excel,2026-11-04
+HW-00130,Anchor M10,147 pcs,excel,2026-11-15
+HW-00204,Washer M12,38 pcs,excel,2026-11-26
+HW-00052,Wood Screw M6,90,excel,2026-11-10
+HW-00343,Hex Bolt M12,186,excel,2026-11-09
+HW-00179,Anchor M8,92,desktop,2026-11-27
+HW-00361,Clamp M10,ten,excel,2026-11-21
+HW-00018,Washer M6,29 pcs,excel,2026-11-20
+HW-00048,Drill Bit M8,145,desktop,2026-11-22
+HW-00381,Hinge M12,130 pcs,desktop,2026-11-06
+HW-00284,Anchor M4,102,desktop,2026-11-18
+,Anchor M8,36,excel,2026-11-16
+HW-00241,Wood Screw M10,103,excel,2026-11-24
+HW-00339,Washer M8,132,excel,2026-11-06
+HW-00004,Drill Bit M4,196,desktop,2026-11-13
+BAD-018,Clamp M12,10-12,desktop,2026-11-19
+HW-00336,Drill Bit M8,twenty,excel,2026-11-25
+HW-00302,Drill Bit M10,36,excel,2026-11-21
+HW-00137,Washer M12,62,desktop,2026-11-06
+HW-00384,Hex Bolt M12,117,excel,2026-11-22
+HW-00341,Nail Pack M12,137 pcs,excel,2026-11-16
+HW-00347,Clamp M6,39,excel,2026-11-17
+HW-00370,Washer M12,50,excel,2026-11-27
+HW-00212,Washer M8,17,excel,2026-11-13
+HW-00253,Wood Screw M12,88 pcs,desktop,2026-11-02
+HW-00168,Wood Screw M8,102,excel,2026-11-11
+HW-00222,Drill Bit M4,90 pcs,excel,2026-11-19
+NEG-005,Hex Bolt M6,-11,desktop,2026-11-25
+HW-00006,Wood Screw M12,97,excel,2026-11-27
+HW-00390,Washer M12,31 pcs,excel,2026-11-17
+HW-00064,Washer M10,ten,desktop,2026-11-06
+HW-00236,Drill Bit M4,59,desktop,2026-11-28
+HW-00245,Washer M10,20 pcs,excel,2026-11-25
+HW-00008,Wood Screw M6,75,desktop,2026-11-13
+HW-00235,Clamp M6,192,desktop,2026-11-13
+HW-00169,Nail Pack M12,195,desktop,2026-11-20
+HW-00090,Nail Pack M6,197,excel,2026-11-15
+HW-00297,Hex Bolt M4,twelve,excel,2026-11-12
+HW-00313,Drill Bit M6,120,desktop,2026-11-25
+HW-00220,Clamp M4,193,excel,2026-11-20
+NEG-018,Clamp M10,-6,excel,2026-11-04
+HW-00053,Anchor M12,140,desktop,2026-11-22
+HW-00306,Nail Pack M6,19,excel,2026-11-03
+ hw-00191 ,Wood Screw M6,96,desktop,2026-11-24
+HW-00319,Hex Bolt M12,21 pcs,desktop,2026-11-30
+BAD-013,Clamp M12,N/A,excel,2026-11-19
+HW-00360,Nail Pack M4,184,desktop,2026-11-01
+HW-00172,Hex Bolt M8,84,excel,2026-11-12
+HW-00382,Nail Pack M4,134,desktop,2026-11-23
+HW-00239,Washer M12,84,excel,2026-11-27
+HW-00033,Washer M12,55,excel,2026-11-08
+HW-00227,Washer M8,88,excel,2026-11-24
+HW-00188,Clamp M12,58 pcs,excel,2026-11-03
+BAD-008,Clamp M4,10-12,desktop,2026-11-15
+HW-00380,Drill Bit M4,181,desktop,2026-11-02
+HW-00301,Drill Bit M8,116,excel,2026-11-25
+HW-00298,Washer M4,192,desktop,2026-11-28
+HW-00321,Anchor M8,140 pcs,excel,2026-11-08
+BAD-014,Drill Bit M8,,excel,2026-11-20
+HW-00197,Nail Pack M12,26,excel,2026-11-09
+HW-00040,Hex Bolt M4,139,desktop,2026-11-06
+HW-00001,Hinge M12,56,desktop,2026-11-18
+HW-00337,Clamp M12,155,desktop,2026-11-02
+HW-00176,Nail Pack M8,3,desktop,2026-11-03
+HW-00372,Drill Bit M6,twenty,desktop,2026-11-09
+HW-00335,Anchor M12,116,desktop,2026-11-05
+NEG-010,Clamp M8,-20,desktop,2026-11-21
+HW-00143,Clamp M8,180,excel,2026-11-15
+HW-00115,Anchor M8,188,desktop,2026-11-27
+HW-00028,Clamp M6,156,desktop,2026-11-23
+HW-00145,Hex Bolt M8,173,desktop,2026-11-25
+HW-00246,Nail Pack M12,149,excel,2026-11-28
+HW-00061,Washer M10,142,desktop,2026-11-02
+HW-00013,Clamp M8,81 pcs,desktop,2026-11-07
+HW-00221,Hinge M6,27,excel,2026-11-08
+HW-00331,Hinge M12,62,excel,2026-11-02
+HW-00293,Wood Screw M10,twelve,desktop,2026-11-14
+ hw-00217 ,Wood Screw M4,38,excel,2026-11-18
+BAD-017,Washer M8,,desktop,2026-11-17
+HW-00082,Washer M4,51,desktop,2026-11-08
+BAD-007,Clamp M6,a few,desktop,2026-11-21
+HW-00158,Washer M4,154,excel,2026-11-25
+HW-00214,Hinge M10,30 pcs,excel,2026-11-29
+HW-00353,Nail Pack M8,54,excel,2026-11-12
+HW-00019,Nail Pack M12,98,excel,2026-11-18
+HW-00078,Anchor M8,1,desktop,2026-11-14
+HW-00364,Washer M4,twenty,excel,2026-11-26
+NEG-004,Anchor M12,-3,desktop,2026-11-06
+HW-00285,Wood Screw M12,62,excel,2026-11-05
+HW-00251,Hex Bolt M10,190,desktop,2026-11-11
+HW-00161,Nail Pack M8,138,excel,2026-11-18
+HW-00327,Wood Screw M4,37,excel,2026-11-13
+HW-00196,Clamp M12,191,desktop,2026-11-29
+HW-00346,Wood Screw M6,180,excel,2026-11-02
+HW-00101,Hex Bolt M8,47 pcs,excel,2026-11-11
+BAD-016,Drill Bit M4,a few,desktop,2026-11-10
+HW-00105,Hex Bolt M6,five,desktop,2026-11-27
+HW-00299,Hex Bolt M6,113,desktop,2026-11-08
+HW-00267,Nail Pack M6,192,desktop,2026-11-10
+HW-00261,Drill Bit M4,131,excel,2026-11-10
+HW-00128,Anchor M4,46,desktop,2026-11-09
+HW-00100,Hex Bolt M4,145,excel,2026-11-05
+NEG-019,Wood Screw M8,-1,desktop,2026-11-20
+HW-00009,Drill Bit M6,163,excel,2026-11-12
+HW-00319,Hex Bolt M12,21 pcs,excel,2026-11-21
+HW-00275,Drill Bit M4,8,excel,2026-11-26
+HW-00192,Drill Bit M12,144,desktop,2026-11-21
+HW-00016,Anchor M12,138,excel,2026-11-29
+HW-00240,Wood Screw M10,93,desktop,2026-11-08
+HW-00259,Washer M12,101,desktop,2026-11-10
+HW-00263,Wood Screw M8,ten,desktop,2026-11-17
+HW-00119,Anchor M12,153,desktop,2026-11-17
+HW-00375,Anchor M6,67,desktop,2026-11-29
+HW-00173,Clamp M12,63,desktop,2026-11-06
+HW-00138,Nail Pack M8,116,desktop,2026-11-08
+HW-00092,Washer M6,21 pcs,desktop,2026-11-13
+ hw-00152 ,Nail Pack M10,144,excel,2026-11-07
+HW-00325,Clamp M6,twelve,excel,2026-11-17
+,Clamp M8,12,excel,2026-11-04
+HW-00032,Wood Screw M12,85,desktop,2026-11-09
+HW-00303,Hex Bolt M6,30,excel,2026-11-17
+HW-00091,Hinge M8,74,excel,2026-11-11
+HW-00002,Clamp M6,167,excel,2026-11-19
+HW-00134,Hinge M12,107,excel,2026-11-15
+HW-00017,Hinge M6,93,excel,2026-11-03
+ hw-00283 ,Clamp M10,107,excel,2026-11-07
+HW-00162,Nail Pack M8,97 pcs,desktop,2026-11-23
+HW-00366,Drill Bit M8,28,excel,2026-11-21
+HW-00203,Drill Bit M6,60,desktop,2026-11-09
+HW-00027,Washer M10,33,desktop,2026-11-09
+HW-00238,Clamp M10,110,excel,2026-11-04
+ hw-00072 ,Clamp M12,81,excel,2026-11-07
+HW-00122,Hinge M10,76,excel,2026-11-26
+HW-00332,Nail Pack M8,127,desktop,2026-11-28
+HW-00199,Drill Bit M12,26 pcs,excel,2026-11-02
+HW-00012,Hinge M8,143,desktop,2026-11-08
+HW-00265,Washer M12,186,excel,2026-11-02
+HW-00074,Hinge M8,138,excel,2026-11-03
+HW-00099,Washer M12,120,desktop,2026-11-30
+HW-00190,Anchor M12,192,excel,2026-11-27
+HW-00289,Nail Pack M8,102,desktop,2026-11-25
+HW-00129,Anchor M6,14,excel,2026-11-04
+ hw-00301 ,Drill Bit M8,116,desktop,2026-11-15
+HW-00131,Anchor M10,14,desktop,2026-11-27
+HW-00268,Hinge M8,twenty,excel,2026-11-15
+HW-00254,Nail Pack M12,113,desktop,2026-11-12
+HW-00167,Wood Screw M10,40,excel,2026-11-11
+BAD-006,Drill Bit M12,a few,excel,2026-11-15
+HW-00194,Anchor M10,165,excel,2026-11-17
+HW-00005,Anchor M4,89,excel,2026-11-18
+HW-00175,Hinge M10,ten,excel,2026-11-15
+HW-00198,Hinge M10,95,excel,2026-11-08
+HW-00368,Drill Bit M6,29,excel,2026-11-21
+HW-00154,Hinge M6,162,excel,2026-11-18
+HW-00112,Drill Bit M4,130,desktop,2026-11-20
+HW-00281,Hex Bolt M12,110,excel,2026-11-08
+HW-00265,Washer M12,42,desktop,2026-11-24
+HW-00371,Wood Screw M10,84,desktop,2026-11-06
+HW-00309,Hinge M10,ten,desktop,2026-11-12
+ hw-00075 ,Drill Bit M4,twelve,desktop,2026-11-18
+HW-00326,Hinge M10,82,desktop,2026-11-09
+HW-00282,Wood Screw M12,48,excel,2026-11-03
+HW-00312,Wood Screw M6,105,excel,2026-11-21
+HW-00385,Hex Bolt M10,186 pcs,excel,2026-11-27
+HW-00356,Wood Screw M8,183,excel,2026-11-21
+HW-00153,Anchor M10,34,desktop,2026-11-17
+HW-00255,Clamp M10,73,excel,2026-11-22
+HW-00088,Clamp M12,157 pcs,excel,2026-11-29
+HW-00097,Hinge M10,140,desktop,2026-11-09
+HW-00185,Washer M12,52,excel,2026-11-17
+HW-00149,Clamp M12,74,desktop,2026-11-15
+HW-00030,Drill Bit M4,17,desktop,2026-11-19
+HW-00352,Anchor M6,twelve,excel,2026-11-25
+NEG-000,Hex Bolt M6,-2,desktop,2026-11-16
+HW-00024,Hex Bolt M12,200,excel,2026-11-16
+HW-00228,Wood Screw M4,146,desktop,2026-11-06
+HW-00021,Anchor M10,29,desktop,2026-11-15
+HW-00054,Wood Screw M6,77 pcs,excel,2026-11-04
+HW-00219,Wood Screw M10,twelve,excel,2026-11-28
+HW-00112,Drill Bit M4,130,excel,2026-11-27
+ hw-00162 ,Nail Pack M8,106 pcs,excel,2026-11-21
+HW-00156,Nail Pack M8,ten,excel,2026-11-14
+HW-00392,Clamp M12,140,excel,2026-11-27
+HW-00114,Anchor M12,134,desktop,2026-11-13
+HW-00076,Drill Bit M10,105,excel,2026-11-18
+HW-00287,Washer M4,47,excel,2026-11-02
+HW-00389,Clamp M4,97,desktop,2026-11-21
+HW-00310,Nail Pack M12,95,desktop,2026-11-20
+HW-00340,Anchor M12,158,excel,2026-11-17
+,Anchor M10,twelve,desktop,2026-11-11
+HW-00034,Hinge M4,105 pcs,desktop,2026-11-22
+HW-00072,Clamp M12,81,desktop,2026-11-13
+HW-00067,Drill Bit M8,118,desktop,2026-11-08
+HW-00194,Anchor M10,10,desktop,2026-11-04
+HW-00069,Anchor M8,198,excel,2026-11-22
+HW-00152,Nail Pack M10,160,desktop,2026-11-07
+HW-00344,Hex Bolt M12,ten,excel,2026-11-06
+HW-00159,Drill Bit M12,107 pcs,excel,2026-11-27
+HW-00269,Clamp M12,200 pcs,excel,2026-11-06
+,Hinge M10,153,desktop,2026-11-05
+HW-00044,Hex Bolt M8,15,desktop,2026-11-02
+,Clamp M12,178,desktop,2026-11-26
+HW-00116,Nail Pack M6,twelve,excel,2026-11-19
+HW-00035,Clamp M10,109,desktop,2026-11-22
+,Nail Pack M12,115,excel,2026-11-18
+HW-00284,Anchor M4,96,excel,2026-11-26
+HW-00215,Nail Pack M10,87,excel,2026-11-24
+HW-00060,Washer M12,177,desktop,2026-11-27
+HW-00318,Drill Bit M12,185,desktop,2026-11-27
+NEG-001,Drill Bit M12,-14,desktop,2026-11-29
+BAD-000,Anchor M10,,desktop,2026-11-04
+,Drill Bit M8,20,desktop,2026-11-24
+HW-00264,Hex Bolt M8,190 pcs,desktop,2026-11-20
+NEG-012,Clamp M10,-18,desktop,2026-11-22
+HW-00305,Anchor M10,157,desktop,2026-11-04
+HW-00038,Washer M8,109,excel,2026-11-08
+HW-00243,Drill Bit M8,199,desktop,2026-11-08
+HW-00108,Wood Screw M6,192,excel,2026-11-04
+HW-00308,Washer M8,41,desktop,2026-11-04
+HW-00328,Hinge M6,126,desktop,2026-11-24
+HW-00045,Washer M4,129,desktop,2026-11-28
+HW-00307,Drill Bit M4,82 pcs,excel,2026-11-29
+HW-00118,Hinge M8,125,excel,2026-11-11
+HW-00155,Wood Screw M6,105,desktop,2026-11-15
+HW-00201,Hex Bolt M4,164,excel,2026-11-08
+HW-00025,Anchor M6,93,desktop,2026-11-08
+HW-00030,Drill Bit M4,194,excel,2026-11-08
+HW-00189,Anchor M12,4 pcs,desktop,2026-11-15
+,Hinge M12,22,desktop,2026-11-22
+HW-00127,Anchor M4,186,desktop,2026-11-10
+HW-00183,Anchor M10,11,desktop,2026-11-19
+HW-00338,Drill Bit M10,183,excel,2026-11-05
+NEG-013,Clamp M4,-19,excel,2026-11-26
+HW-00080,Nail Pack M6,131,desktop,2026-11-10
+HW-00153,Anchor M10,34,excel,2026-11-04
+HW-00212,Washer M8,17,desktop,2026-11-02
+HW-00102,Drill Bit M10,84,excel,2026-11-25
+HW-00330,Nail Pack M4,79,desktop,2026-11-13
+00124,Anchor M6,7,desktop,2026-11-05
+HW-00232,Nail Pack M12,152,excel,2026-11-02
+HW-00355,Clamp M8,98,excel,2026-11-01
+HW-00079,Drill Bit M10,156 pcs,excel,2026-11-15
+HW-00062,Drill Bit M6,11,desktop,2026-11-22
+HW-00007,Hinge M4,93,desktop,2026-11-22
+HW-00234,Anchor M8,ten,excel,2026-11-04
+HW-00049,Anchor M10,62,desktop,2026-11-22
+HW-00022,Anchor M12,185,desktop,2026-11-17
+HW-00023,Hinge M6,twelve,excel,2026-11-25
+HW-00174,Clamp M12,157,desktop,2026-11-16
+,Washer M8,119,desktop,2026-11-16
+NEG-006,Wood Screw M8,-13,desktop,2026-11-19
+HW-00065,Clamp M6,86,excel,2026-11-06
+HW-00357,Hinge M6,123,excel,2026-11-30
+HW-00279,Hinge M10,13,excel,2026-11-03
+HW-00171,Nail Pack M6,five,excel,2026-11-29
+HW-00144,Clamp M8,11,excel,2026-11-01
+HW-00023,Hinge M6,twelve,desktop,2026-11-22
+HW-00355,Clamp M8,98,desktop,2026-11-10
+NEG-002,Hex Bolt M6,-17,desktop,2026-11-29
+HW-00107,Nail Pack M8,56,excel,2026-11-06
+HW-00397,Washer M12,15 pcs,excel,2026-11-08
+HW-00267,Nail Pack M6,192,excel,2026-11-27
+HW-00202,Wood Screw M12,ten,desktop,2026-11-19
+HW-00272,Anchor M10,42,desktop,2026-11-27
+HW-00031,Hex Bolt M6,19,desktop,2026-11-29
+BAD-001,Drill Bit M8,a few,excel,2026-11-15
+HW-00324,Washer M8,156,excel,2026-11-24
+NEG-007,Clamp M12,-8,excel,2026-11-13
+HW-00348,Hex Bolt M6,121 pcs,desktop,2026-11-18
+124,Wood Screw M12,174,excel,2026-11-02
+HW-00296,Nail Pack M4,90,excel,2026-11-20
+HW-00166,Hex Bolt M6,117,excel,2026-11-28
+HW-00248,Anchor M12,78,desktop,2026-11-12
+HW-00231,Drill Bit M10,30 pcs,desktop,2026-11-10
+HW-00187,Wood Screw M10,87,desktop,2026-11-05
+HW-00141,Anchor M6,39,desktop,2026-11-02
+HW-00377,Washer M10,57,desktop,2026-11-15
+HW-00205,Hex Bolt M6,170,desktop,2026-11-12
+HW-00046,Wood Screw M6,153,excel,2026-11-04
+HW-00323,Nail Pack M10,41,excel,2026-11-15
+HW-00037,Hinge M6,28,desktop,2026-11-18
+HW-00230,Nail Pack M10,156,excel,2026-11-07
+HW-00191,Wood Screw M6,96,excel,2026-11-01
+,Drill Bit M10,113 pcs,desktop,2026-11-10
+HW-00320,Clamp M12,147,desktop,2026-11-16
+ hw-00361 ,Clamp M10,ten,desktop,2026-11-23
+NEG-008,Wood Screw M12,-5,excel,2026-11-02
+HW-00294,Anchor M8,47,desktop,2026-11-03
+HW-00071,Hex Bolt M4,68,excel,2026-11-12
+,Clamp M8,43,excel,2026-11-10
+HW-00200,Wood Screw M10,49,desktop,2026-11-22
+HW-00345,Clamp M6,185,desktop,2026-11-02
+BAD-015,Anchor M12,a few,desktop,2026-11-22
+HW-00163,Hinge M10,99,desktop,2026-11-11
+HW-00363,Hinge M12,167 pcs,desktop,2026-11-30
+HW-00073,Anchor M4,49 pcs,excel,2026-11-01
+HW-00126,Washer M6,196,desktop,2026-11-24
+HW-00066,Clamp M4,28 pcs,excel,2026-11-08
+HW-00358,Washer M4,70,desktop,2026-11-08
+HW-00063,Clamp M12,200,desktop,2026-11-30
+HW-00334,Hinge M8,14,excel,2026-11-03
+HW-00140,Hinge M10,161,desktop,2026-11-18
+BAD-002,Nail Pack M8,a few,excel,2026-11-04
+HW-00209,Hex Bolt M12,158,excel,2026-11-15
+,Hinge M12,67,desktop,2026-11-15
+HW-00047,Hex Bolt M12,ten,desktop,2026-11-14
+HW-00346,Wood Screw M6,180,desktop,2026-11-15
+HW-00262,Drill Bit M10,55,desktop,2026-11-08
+HW-00135,Clamp M8,twelve,desktop,2026-11-20
+HW-00028,Clamp M6,156,excel,2026-11-21
+HW-00147,Wood Screw M10,126,excel,2026-11-14
+NEG-015,Washer M10,-13,excel,2026-11-12
+HW-00359,Hinge M6,136,desktop,2026-11-04
+HW-00164,Clamp M10,181,desktop,2026-11-16
+NEG-009,Clamp M6,-4,desktop,2026-11-11
+NEG-011,Nail Pack M10,-9,desktop,2026-11-12
+HW-00304,Wood Screw M8,144,excel,2026-11-23
+HW-00142,Anchor M10,79,desktop,2026-11-15
+HW-00271,Wood Screw M12,96,desktop,2026-11-10
+ hw-00337 ,Clamp M12,155,excel,2026-11-15
+HW-00290,Drill Bit M4,74,excel,2026-11-09
+HW-00029,Drill Bit M10,172,excel,2026-11-04
+HW-00393,Drill Bit M6,118,excel,2026-11-07
+HW-00104,Drill Bit M6,14,desktop,2026-11-25
+BAD-009,Clamp M10,2.5,desktop,2026-11-23
+HW-00314,Hex Bolt M4,twenty,desktop,2026-11-10
+HW-00083,Nail Pack M10,five,desktop,2026-11-23
+HW-00218,Drill Bit M6,191,desktop,2026-11-19
+HW-00322,Clamp M8,176 pcs,excel,2026-11-03
+HW-00311,Anchor M10,17 pcs,excel,2026-11-17
+,Drill Bit M12,102,excel,2026-11-26
+HW-00178,Clamp M10,51 pcs,desktop,2026-11-08
+HW-00351,Anchor M12,185 pcs,excel,2026-11-07
+HW-00300,Drill Bit M10,94 pcs,desktop,2026-11-20
+HW-00376,Anchor M4,181,excel,2026-11-12
+HW-00106,Hinge M6,40,excel,2026-11-22
+HW-00120,Hinge M10,five,excel,2026-11-18
+HW-00396,Nail Pack M6,103,desktop,2026-11-25
+HW-00059,Clamp M12,181,desktop,2026-11-04
+HW-00223,Hex Bolt M12,110,excel,2026-11-01
+HW-00043,Nail Pack M6,188,desktop,2026-11-10
+HW-00177,Anchor M10,89,excel,2026-11-15
+HW-00133,Anchor M4,145,desktop,2026-11-04
+BAD-005,Washer M6,,desktop,2026-11-18
+NEG-014,Wood Screw M4,-8,excel,2026-11-05
+HW-00151,Nail Pack M10,1,desktop,2026-11-07
+HW-00125,Hinge M8,31,desktop,2026-11-24
+HW-00383,Nail Pack M4,24,excel,2026-11-05
+,Wood Screw M10,178 pcs,excel,2026-11-05
+HW-00375,Anchor M6,120,excel,2026-11-22
+HW-00051,Wood Screw M4,145,desktop,2026-11-17
+HW-00216,Drill Bit M8,110,excel,2026-11-05
+HW-00110,Hinge M4,161,excel,2026-11-28
+HW-00278,Clamp M4,39,excel,2026-11-08
+HW-00224,Anchor M8,180,excel,2026-11-01
+HW-00367,Washer M12,127,excel,2026-11-09
+NEG-017,Anchor M4,-12,desktop,2026-11-03
+HW-00020,Wood Screw M12,3 pcs,excel,2026-11-25
+HW-00386,Wood Screw M4,56,excel,2026-11-12
+ hw-00241 ,Wood Screw M10,103,desktop,2026-11-17
+HW-00276,Anchor M10,10,desktop,2026-11-25
+HW-00186,Washer M8,70,excel,2026-11-26
+HW-00342,Drill Bit M4,185,desktop,2026-11-06
+HW-00277,Hex Bolt M4,115,desktop,2026-11-09
+HW-00395,Hex Bolt M10,26,desktop,2026-11-08
+HW-00136,Hinge M6,five,excel,2026-11-22
+HW-00057,Wood Screw M10,five,excel,2026-11-02
+HW-00292,Washer M10,twelve,excel,2026-11-12
+HW-00056,Hinge M8,88,excel,2026-11-09
+HW-00260,Drill Bit M6,165,desktop,2026-11-21
+HW-00280,Hex Bolt M12,128,desktop,2026-11-23
+,Hex Bolt M10,ten,desktop,2026-11-15
+HW-00391,Hex Bolt M4,58,excel,2026-11-15
+HW-00394,Hex Bolt M10,five,desktop,2026-11-08
+HW-00379,Hinge M6,171,desktop,2026-11-17
+,Clamp M4,84,excel,2026-11-14
+HW-00233,Hex Bolt M4,154,desktop,2026-11-10
+HW-00398,Drill Bit M12,188 pcs,excel,2026-11-08
+HW-00085,Wood Screw M10,193,desktop,2026-11-06
+BAD-010,Hinge M8,a few,desktop,2026-11-19
+BAD-019,Clamp M6,10-12,excel,2026-11-21
+HW-00114,Anchor M12,134,excel,2026-11-15
+HW-00139,Nail Pack M4,73,desktop,2026-11-30
+HW-00015,Washer M8,twenty,desktop,2026-11-08
+HW-00148,Wood Screw M6,172,excel,2026-11-14
+HW-00111,Hex Bolt M8,31,excel,2026-11-22
+HW-00388,Washer M10,47,excel,2026-11-29
+ hw-00139 ,Nail Pack M4,4,excel,2026-11-07
+HW-00014,Hinge M10,twelve,excel,2026-11-29
+HW-00288,Hinge M4,12,excel,2026-11-30
+HW-00041,Hinge M10,124,desktop,2026-11-06
+BAD-012,Wood Screw M8,10-12,excel,2026-11-17
+BAD-011,Washer M8,,excel,2026-11-07
+HW-00226,Wood Screw M12,8,desktop,2026-11-13
+HW-00093,Hinge M4,181,desktop,2026-11-01
+HW-00362,Drill Bit M8,74,desktop,2026-11-30
+HW-00211,Nail Pack M4,126,desktop,2026-11-11
+HW-00250,Wood Screw M4,74,excel,2026-11-15
+HW-00349,Nail Pack M12,170,excel,2026-11-11
+HW-00208,Drill Bit M12,115,desktop,2026-11-15
+HW-00252,Washer M4,129,excel,2026-11-04
+HW-00333,Anchor M8,35,excel,2026-11-12
+HW-00257,Anchor M8,99,desktop,2026-11-11
+HW-00286,Drill Bit M6,140,excel,2026-11-23
+HW-00195,Washer M10,138,excel,2026-11-12
+HW-00252,Washer M4,129,desktop,2026-11-27
+HW-00098,Clamp M8,8,excel,2026-11-24
+HW-00068,Clamp M8,50,excel,2026-11-28
+HW-00247,Washer M10,twelve,desktop,2026-11-16
+HW-00003,Washer M10,2,excel,2026-11-09
+HW-00182,Anchor M6,159,desktop,2026-11-29
+NEG-003,Nail Pack M8,-19,desktop,2026-11-30
+HW-00026,Wood Screw M10,21 pcs,desktop,2026-11-25
+HW-00316,Anchor M6,51,excel,2026-11-20
+HW-00229,Wood Screw M8,13 pcs,excel,2026-11-22
+HW-00385,Hex Bolt M10,111,desktop,2026-11-30
+HW-00160,Anchor M12,186,excel,2026-11-28
+HW-00094,Clamp M4,120,desktop,2026-11-27
+HW-00070,Hex Bolt M4,twelve,excel,2026-11-06
+HW-00146,Nail Pack M8,121 pcs,desktop,2026-11-19
+HW-00249,Nail Pack M10,80,desktop,2026-11-02
+HW-00084,Clamp M6,127,desktop,2026-11-21
+HW-00283,Clamp M10,five,desktop,2026-11-21
+HW-00087,Washer M10,117 pcs,excel,2026-11-25
+,Wood Screw M6,five,excel,2026-11-06
+HW-00329,Hinge M6,81,excel,2026-11-17
+,Drill Bit M4,101,desktop,2026-11-19
+HW-00354,Anchor M8,185,desktop,2026-11-19
+HW-00274,Drill Bit M6,129,excel,2026-11-03
